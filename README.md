@@ -16,6 +16,3 @@ I’m a student developer who loves jumping into different technologies. I don't
 ---
 
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="Views" />
-</p>
